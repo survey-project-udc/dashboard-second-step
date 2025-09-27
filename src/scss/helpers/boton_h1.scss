@@ -1,0 +1,69 @@
+.title-principal {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 32px;
+      font-style: italic;
+      font-weight: 700;
+      line-height: 43.58px;
+      text-align: center;
+      color: white;
+      width: 328px;
+      height: 44px;
+      gap: 0px;
+      top: 3%;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    }
+
+    .button-estadistica{
+        top: 20%;
+        left: 5%;
+        padding: 10px 20px;
+        width: 250px;
+        background-color: #FF79CE; /* Relleno */
+        border: 1.5px solid #8C61FF; /* Outline */
+        color: #FFFFFF; /* Color del texto */
+        text-decoration: none;
+        font-size: 16px;
+      text-align: center;
+        font-weight: bold;
+        opacity: 1; /* Opacidad del texto */
+        border-radius: 4px;
+        z-index: 5; /* Asegura que esté por encima de otros elementos */
+      &:hover {
+        background-color: #FFFFFF; /* Cambia el fondo a blanco en hover */
+        color: #8C61FF; /* Cambia el texto a verde en hover */
+        border: 2px solid #FFFFFF; /* Color del texto al pasar el ratón */
+      }
+  
+      .icon {
+        margin-right: 10px;
+      }
+}
+    .button-principal {
+        top: 20%;
+        left: 5%;
+        padding: 10px 20px;
+        width: 290px; // Ancho fijo
+    height: 40px;
+        background-color: #FF79CE; /* Relleno */
+        border: 0.5px solid #8C61FF;; /* Outline */
+        color: #FFFFFF; /* Color del texto */
+        text-decoration: none;
+      text-align: center;
+      border-radius: 8px; // Borde redondeado
+      gap: 10px; // Espacio entre elementos internos (si aplica)
+      opacity: 1; // Opacidad completa
+      display: inline-block; // Para asegurar que respete el ancho y altura fijos
+      cursor: pointer; // Cambia el cursor al pasar sobre el botón
+      transition: opacity 0.3s ease; /* Permite manipular la posición */
+        z-index: 5; /* Asegura que esté por encima de otros elementos */
+      &:hover {
+        background-color: #8C61FF; /* Color de fondo al pasar el ratón */
+          color: #FFFFFF; 
+          opacity: 0.8;
+      }
+  
+      .icon {
+        margin-right: 10px;
+      }
+    }
+    

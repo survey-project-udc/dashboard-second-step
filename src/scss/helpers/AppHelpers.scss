@@ -1,0 +1,112 @@
+.mt-10 {
+    margin-top: 10px;
+}
+
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.mb-30 {
+    margin-bottom: 30px;
+}
+
+.mb-50 {
+    margin-bottom: 50px;
+}
+
+.ml-10{
+    margin-left: 10px;
+}
+
+.ml-50{
+    margin-left: 50px;
+}
+.ml-20{
+    margin-left: 50px;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+.mt-30 {
+    margin-top: 30px;
+}
+
+.tabla-box {
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+  }
+
+  .delete-icon {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; /* Ajusta el tamaño según sea necesario */
+    height: 30px; /* Ajusta el tamaño según sea necesario */
+    border-radius: 50%;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+  }
+  
+  .delete-icon i {
+    font-size: 16px; /* Ajusta el tamaño del icono según sea necesario */
+  }
+  
+  .delete-icon:hover {
+    background-color: #e0e0e0; /* Color gris claro */
+  }
+
+.button-link-amarillo {
+    top: 20%;
+      padding: 10px 20px;
+      width: 250px;
+      background-color: #8C61FF; /* Relleno */
+      border: 1.5px solid #FFFFFF; /* Outline */
+      color: #FFFFFF; /* Color del texto */
+      text-decoration: none;
+      font-size: 16px;
+    text-align: center;
+      font-weight: bold;
+      opacity: 1; /* Opacidad del texto */
+      border-radius: 4px;
+      position: relative; /* Permite manipular la posición */
+      z-index: 5; /* Asegura que esté por encima de otros elementos */
+  }
+  .button-link-amarillo:hover {
+    background-color: #FFFFFF; /* Cambia el fondo a blanco en hover */
+    color: #8C61FF; /* Cambia el texto a verde en hover */
+    border: 2px solid #8C61FF;/* Color del texto al pasar el ratón */
+  }
+
+  .button-link-verde {
+    position: absolute;
+  top: 25%;
+  width: 250px;
+    padding: 10px 20px;
+    background-color: #8C61FF; /* Relleno */
+    border: 1.5px solid #FF79CE; /* Outline */
+    color: #FFFFFF; /* Color del texto */
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    opacity: 1; /* Opacidad total */
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+    position: relative;
+    z-index: 10;
+}
+.margen{
+  margin-left: 30px;
+}
+.button-link-verde:hover {
+    background-color: #FFFFFF; /* Cambia el fondo a blanco en hover */
+    color: #8C61FF; /* Cambia el texto a verde en hover */
+    border: 2px solid #8C61FF; /* Cambia el borde a verde en hover */
+}

@@ -1,0 +1,68 @@
+.input {
+    width: 479.36px;
+    height: 48px;
+    border-radius: 8px 0px 0px 0px;
+    background-color: #E8E8E8;
+    border: 1px solid #cfcfcf; /* ajusta el color del borde si es necesario */
+    opacity: 1; /* Mantén la opacidad en 1 para que el input sea visible */
+    
+    &:focus {
+      border-color: #b3b3b3; /* Cambia el borde al hacer focus si deseas */
+    }
+  }
+  
+  .field {
+    margin-bottom: 1rem;
+  }
+  
+  .label {
+    font-size: 14px; /* ajusta el tamaño del texto */
+    color: #4a4a4a; /* color del texto del label */
+  }
+  .input[type="date"] {
+    width: 479.36px;
+    height: 48px;
+    border-radius: 8px 0px 0px 0px;
+    background-color: #E8E8E8;
+    border: 1px solid #cfcfcf;
+    padding-left: 2.5rem; /* para que no se superponga con el ícono */
+    opacity: 1;
+  
+    &::-webkit-calendar-picker-indicator {
+      cursor: pointer;
+      filter: invert(0.5); /* Estilo para que combine con el fondo */
+    }
+  
+    &:focus {
+      border-color: #b3b3b3;
+      outline: none;
+    }
+  }
+  
+  .icon.is-left {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; /* para que no bloquee el click en el input */
+  }
+  
+  .field {
+    position: relative;
+  }
+  
+  .control.has-icons-left {
+    position: relative;
+  }
+  
+
+  .control.has-icons-left {
+    position: relative;
+    
+    .icon.is-left {
+      left: 10px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }

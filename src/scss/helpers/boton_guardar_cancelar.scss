@@ -1,0 +1,78 @@
+.boton-guardar {
+    background-color: #FF79CE; // Color de relleno
+    border: 1px solid #FF79CE; // Outline negro
+    color: #FFFFFF; // Color del texto
+    width: 307px; // Ancho fijo
+    height: 40px; // Altura adaptativa
+    padding: 8px 12px; // Espaciado interno
+    border-radius: 8px; // Borde redondeado
+    gap: 10px; // Espacio entre elementos internos (si aplica)
+    opacity: 1; // Opacidad completa
+    display: inline-block; // Para asegurar que respete el ancho y altura fijos
+    cursor: pointer; // Cambia el cursor al pasar sobre el botón
+    transition: opacity 0.3s ease; // Suaviza los cambios de opacidad (opcional)
+  
+    &:hover {
+      opacity: 0.8; // Cambia ligeramente la opacidad al pasar el ratón (opcional)
+    }
+  
+    &:disabled {
+      background-color: #CCCCCC; // Color deshabilitado
+      border: 1px solid #999999;
+      cursor: not-allowed; // Cambia el cursor a no permitido
+      opacity: 0.5;
+    }
+  }
+
+  .boton-cancelar {
+    background-color: rgba(255, 255, 255, 0.06); // Relleno con blanco y 6% de opacidad
+    border: 1px solid #FF79CE; // Borde con color #206A5D y opacidad completa
+    color: rgba(60, 60, 67, 1); // Texto con color #3C3C43 y opacidad completa
+    width: 170px; // Ancho fijo
+    height: 40px; // Altura fija
+    padding: 8px 12px; // Espaciado interno
+    border-radius: 8px; // Borde redondeado solo en la esquina superior izquierda
+    gap: 10px; // Espacio entre elementos internos (si aplica)
+    display: inline-block; // Para respetar el ancho y la altura fijos
+    cursor: pointer; // Cambia el cursor al pasar sobre el botón
+    opacity: 1;
+    position: relative; 
+    transition: opacity 0.3s ease; // Suaviza el cambio de opacidad
+  
+    &:hover {
+      opacity: 0.8; // Cambia la opacidad al pasar el ratón (opcional)
+    }
+  
+    &:disabled {
+      background-color: #CCCCCC; // Color de fondo para estado deshabilitado
+      border: 1px solid #999999; // Borde para estado deshabilitado
+      cursor: not-allowed; // Cambia el cursor al pasar sobre el botón deshabilitado
+      opacity: 0.5; // Reduce la opacidad para indicar que está deshabilitado
+    }
+  }
+
+  .boton-seleccionar {
+    background-color: #FF79CE; // Color de relleno
+    border: 1px solid #FF79CE; // Outline negro
+    color: #FFFFFF; // Color del texto
+    width: 307px; // Ancho fijo
+    height: 40px; // Altura adaptativa
+    padding: 8px 12px; // Espaciado interno
+    border-radius: 8px; // Borde redondeado
+    gap: 10px; // Espacio entre elementos internos (si aplica)
+    opacity: 1; // Opacidad completa
+    display: inline-block; // Para asegurar que respete el ancho y altura fijos
+    cursor: pointer; // Cambia el cursor al pasar sobre el botón
+    transition: opacity 0.3s ease; // Suaviza los cambios de opacidad (opcional)
+  
+    &:hover {
+      opacity: 0.8; // Cambia ligeramente la opacidad al pasar el ratón (opcional)
+    }
+  
+    &:disabled {
+      background-color: #CCCCCC; // Color deshabilitado
+      border: 1px solid #999999;
+      cursor: not-allowed; // Cambia el cursor a no permitido
+      opacity: 0.5;
+    }
+  }

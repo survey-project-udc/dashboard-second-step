@@ -1,0 +1,38 @@
+.DS_Store
+node_modules
+/dist
+
+# local env files
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignorar la carpeta inicioDashboard completa
+src/assets/icons/inicioDashboard/
+
+# Ignorar la carpeta services completa
+src/services/
+
+# Ignorar archivos de configuración sensibles
+src/views/Auth/configAWS.js
+src/views/Auth/ConfigFirebase.js
+
+# Ignorar carpeta firebase
+firebase/
+
+
+backend-maps
